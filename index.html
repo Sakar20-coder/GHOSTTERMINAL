@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Operation: Ghost Terminal</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ─── LANDING PAGE ─── -->
+    <div id="landing">
+        <div class="landing-bg-glow"></div>
+        <div class="landing-content">
+            <h1 class="landing-title">
+                Operation: <span class="ghost">Ghost</span> Terminal
+            </h1>
+            <p class="landing-sub">
+                "The administrator vanished years ago.<br />The server never shut down."
+            </p>
+            <div class="mission-card">
+                <div class="label">▸ Mission Briefing</div>
+                <div class="brief">
+                    An abandoned Linux server has been discovered after years of silence.
+                    Rumors say its administrator disappeared while hiding an important message.
+                    You are the <span>incident response team</span>.
+                    Only the terminal is available.
+                    Every clue unlocks the next.
+                    <br /><br />
+                    <span style="opacity:0.6;font-size:0.85rem;">
+                        ⚡ Find the flag. No buttons. Only commands.
+                    </span>
+                </div>
+            </div>
+            <button class="btn-start" id="btn-start">
+                <span class="pulse-ring"></span>
+                ▶ Start Mission
+            </button>
+            <div class="landing-footer">PGS // CYBER RANGE // CLASSIFIED</div>
+        </div>
+    </div>
+
+    <!-- ─── BOOT OVERLAY ─── -->
+    <div id="boot-overlay">
+        <div class="boot-text" id="boot-line1">Connecting<span class="boot-spinner"></span></div>
+        <div class="boot-text" id="boot-line2">Authenticating<span class="boot-spinner"></span></div>
+        <div class="boot-text" id="boot-line3">Loading filesystem<span class="boot-spinner"></span></div>
+        <div class="boot-text" id="boot-line4">Welcome.</div>
+    </div>
+
+    <!-- ─── TERMINAL ─── -->
+    <div id="terminal-container">
+        <div class="term-header">
+            <div class="dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+            </div>
+            <span class="title">root@ghost:~ — bash</span>
+            <button class="mute-btn" id="mute-btn" title="Toggle sound">🔊</button>
+        </div>
+        <div id="term-output"></div>
+        <div id="term-input-line">
+            <span id="term-prompt">root@ghost:~$ </span>
+            <input type="text" id="term-input" autofocus spellcheck="false" autocomplete="off" />
+            <span id="term-cursor"></span>
+        </div>
+    </div>
+
+    <!-- ─── GLITCH OVERLAY ─── -->
+    <div id="glitch-overlay"></div>
+    <div id="scanlines"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
