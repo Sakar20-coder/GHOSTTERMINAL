@@ -46,7 +46,7 @@ FS['/'] = makeDir({
         }, 'drwxr-xr-x', 'root')
     }, 'drwxr-xr-x', 'root'),
     'root': makeDir({
-        'flag.txt': makeFile('🎯 MISSION COMPLETE\n\nCongratulations.\nYou successfully reconstructed the administrator\'s final message.\n\nPGS{WELCOME_TO_THE_RED_TEAM}\n\n"You started this course learning commands.\nToday you finished thinking like an investigator.\nThe best hackers are not those who know every tool.\nThey are the ones who never stop asking questions."\n', 'rw-------', 340, 'root')
+        'flag.txt': makeFile('🎯 MISSION COMPLETE\n\nCongratulations.\nYou successfully reconstructed the administrator\'s final message.\n\nMIT{WELCOME_TO_THE_RED_TEAM}\n\n"You started this course learning commands.\nToday you finished thinking like an investigator.\nThe best hackers are not those who know every tool.\nThey are the ones who never stop asking questions."\n', 'rw-------', 340, 'root')
     }, 'drwx------', 'root'),
     // Decoys
     'virus.sh': makeFile('#!/bin/bash\necho "You got infected!"\nrm -rf /tmp/*\n', 'rwxr-xr-x', 40),
